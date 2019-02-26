@@ -2,6 +2,9 @@
 
 As the core features of the aeternity blockchain and the blockchain field evolves, the Base aepp plans to roll out more features in the future. This roadmap gives an overview of the planned features (longer terms)
 
+## Wallets improvements
+Transaction history supplied by the middleware will be integrated in the base aepp, showing minified tx information and quick link into the aeternity explorer.
+
 ## Next integrations of hardware wallets
 
 1. AirGap Integration (offline signing)
