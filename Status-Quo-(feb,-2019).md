@@ -3,9 +3,7 @@
 ## Introduction
 The base aepp is æternity's official user centric aepp which functions as a wallet, aepp browser, identity manager. Its goal is to offer users an easy access to the aeternity blockchain and make use of its core features. The team's goal is to translate those core features into daily usable features which are solving use cases and adding value to our users.
 
-[Live version](https://base.aepps.com)
-[Stage version](http://stage-identity.aepps.com) 
-[MVP version](mvp.origin.aepps.com)
+[Live version](https://base.aepps.com) • [Stage version](http://stage-identity.aepps.com) • [MVP version](mvp.origin.aepps.com)
 
 ## Current features (v0.7.0.)
 
